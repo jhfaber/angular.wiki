@@ -5,10 +5,12 @@ For create components,
 - Selector
 -- Give name to the component
 - Template 
--- Html path
+    - Html path
 - styleUrls
 -- CSS paths.
 - Export is for view the class in global form
 - on init for construct the class. 
 
 app component is the main class of all angular 
+
+. app.module.ts import the components 
