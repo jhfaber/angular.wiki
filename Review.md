@@ -29,3 +29,10 @@ For doing bootstrap is better dowload the project
 - npm install bootstrap --save
 - In our **package.json** it install bring the boostrap and version (without save it dont keep save in package.json)
 - In Angular-cli.json styles, we need write the path of bootstrap.min.css
+
+## Getting started
+For more information about [Angular Cli](https://github.com/angular/angular-cli/wiki) you can visit that, in other wise feel free to speak with me in any moment
+
+
+
+
