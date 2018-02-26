@@ -36,7 +36,6 @@ For doing bootstrap is better dowload the project
 For more information about [Angular Cli](https://github.com/angular/angular-cli/wiki) you can visit that, in other wise feel free to speak with me in any moment
 
 
-41
 
 
 
