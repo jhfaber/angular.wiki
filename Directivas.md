@@ -1,6 +1,6 @@
 Representa todo lo que pueda manipular el DOM, 
 
-Types of directives: 
+## Types of directives: 
 - Components
 - Structures (nglf, ngFor, ngSwithc)
 - Attribute (ngClass, ngStyle)
