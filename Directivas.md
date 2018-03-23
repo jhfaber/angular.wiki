@@ -19,5 +19,6 @@ Para identificar si es padre o hijo tenemos lo siguiente: En el html del compone
 - Padre a hijo, Pasar los valores con corchetes que son el atributo [persona]="John"
 
 - Hijo a Padre (emision) ="metodo($event)"
+- #zzz Es un apodo.
 
 
